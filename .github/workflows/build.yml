@@ -25,16 +25,16 @@ jobs:
         run: |
           chmod +x gradlew
           ./gradlew assembleRelease --stacktrace
-          cp app/build/outputs/apk/release/app-release.apk ../Zaehlerroute.apk
+          cp app/build/outputs/apk/release/app-release.apk ../Zaehlerjagd.apk
       - uses: actions/upload-artifact@v4
         with:
-          name: Zaehlerroute-apk
-          path: Zaehlerroute.apk
+          name: Zaehlerjagd.apk
+          path: Zaehlerjagd.apk
       - name: Als Release veröffentlichen
         uses: softprops/action-gh-release@v2
         with:
           tag_name: build-${{ github.run_number }}
-          name: Zählerableser Route (Build ${{ github.run_number }})
+          name: Zählerjagd (Build ${{ github.run_number }})
           body: APK zum Installieren auf dem Android-Handy.
-          files: Zaehlerroute.apk
+          files: Zaehlerjagd.apk
           make_latest: true
