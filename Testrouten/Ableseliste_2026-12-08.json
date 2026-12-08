@@ -1,0 +1,184 @@
+{
+  "format": "zaehlerroute-eingabe",
+  "version": 1,
+  "gespeichert": "2026-12-08T11:36:38",
+  "ort": "Köln",
+  "anfahrt_mit_auto": true,
+  "startadresse": "Frankfurter Straße 100, 51065 Köln",
+  "rundweg_zurueck_zum_auto": true,
+  "minuten_pro_haus": 3,
+  "strassen": [
+    {
+      "strasse": "Aduchtstr., 50668 Köln",
+      "hausnummern": "12"
+    },
+    {
+      "strasse": "Am Zuckerberg, 50668 Köln",
+      "hausnummern": "2"
+    },
+    {
+      "strasse": "Antwerpener Str., 50668 Köln",
+      "hausnummern": "57"
+    },
+    {
+      "strasse": "Balthasarstr., 50668 Köln",
+      "hausnummern": "20, 82"
+    },
+    {
+      "strasse": "Bernhard-Letterhaus-Str., 50670 Köln",
+      "hausnummern": "34"
+    },
+    {
+      "strasse": "Blumenthalstr., 50670 Köln",
+      "hausnummern": "6"
+    },
+    {
+      "strasse": "Brabanter Str., 50674 Köln",
+      "hausnummern": "1"
+    },
+    {
+      "strasse": "Brüsseler Str., 50672 Köln",
+      "hausnummern": "89"
+    },
+    {
+      "strasse": "Clever Str., 50668 Köln",
+      "hausnummern": "31"
+    },
+    {
+      "strasse": "Ebertplatz, 50668 Köln",
+      "hausnummern": "1"
+    },
+    {
+      "strasse": "Ewaldisstr., 50670 Köln",
+      "hausnummern": "4, 4a"
+    },
+    {
+      "strasse": "Flandrische Str., 50674 Köln",
+      "hausnummern": "13"
+    },
+    {
+      "strasse": "Genter Str., 50672 Köln",
+      "hausnummern": "2, 4"
+    },
+    {
+      "strasse": "Gladbacher Wall, 50670 Köln",
+      "hausnummern": "5"
+    },
+    {
+      "strasse": "Hansaring, 50670 Köln",
+      "hausnummern": "19, 32, 37a, 45, 60, 79, 92, 133"
+    },
+    {
+      "strasse": "Herwarthstr., 50672 Köln",
+      "hausnummern": "22"
+    },
+    {
+      "strasse": "Hohenzollernring, 50672 Köln",
+      "hausnummern": "52, 67"
+    },
+    {
+      "strasse": "Hülchrathstr., 50670 Köln",
+      "hausnummern": "31"
+    },
+    {
+      "strasse": "Innere Kanalstr., 50670 Köln",
+      "hausnummern": "200, 216"
+    },
+    {
+      "strasse": "Kaiser-Wilhelm-Ring, 50672 Köln",
+      "hausnummern": "7, 30, 34"
+    },
+    {
+      "strasse": "Kamekestr., 50672 Köln",
+      "hausnummern": "18"
+    },
+    {
+      "strasse": "Krefelder Str., 50670 Köln",
+      "hausnummern": "4, 52, 82, 84, 86, 88, 90, 92, 94, 96, 98, 100"
+    },
+    {
+      "strasse": "Krefelder Wall, 50670 Köln",
+      "hausnummern": "19, 48"
+    },
+    {
+      "strasse": "Lupusstr., 50670 Köln",
+      "hausnummern": "7, 32"
+    },
+    {
+      "strasse": "Lübecker Str., 50670 Köln",
+      "hausnummern": "25"
+    },
+    {
+      "strasse": "Lütticher Str., 50674 Köln",
+      "hausnummern": "69"
+    },
+    {
+      "strasse": "Maastrichter Str., 50672 Köln",
+      "hausnummern": "18, 44a"
+    },
+    {
+      "strasse": "Maybachstr., 50670 Köln",
+      "hausnummern": "82"
+    },
+    {
+      "strasse": "Melchiorstr., 50670 Köln",
+      "hausnummern": "12, 23, 28"
+    },
+    {
+      "strasse": "Mevissenstr., 50668 Köln",
+      "hausnummern": "3, 14, 16"
+    },
+    {
+      "strasse": "Moltkestr., 50674 Köln",
+      "hausnummern": "88"
+    },
+    {
+      "strasse": "Neusser Str., 50670 Köln",
+      "hausnummern": "27, 29, 50, 52"
+    },
+    {
+      "strasse": "Niehler Str., 50670 Köln",
+      "hausnummern": "3"
+    },
+    {
+      "strasse": "Nikolaus-Gross-Str., 50670 Köln",
+      "hausnummern": "1, 3, 5"
+    },
+    {
+      "strasse": "Riehler Str., 50668 Köln",
+      "hausnummern": "85"
+    },
+    {
+      "strasse": "Schillingstr., 50670 Köln",
+      "hausnummern": "59"
+    },
+    {
+      "strasse": "Spichernstr., 50672 Köln",
+      "hausnummern": "37"
+    },
+    {
+      "strasse": "Theodor-Heuss-Ring, 50668 Köln",
+      "hausnummern": "28"
+    },
+    {
+      "strasse": "Venloer Str., 50672 Köln",
+      "hausnummern": "1, 18, 30, 46"
+    },
+    {
+      "strasse": "Weißenburgstr., 50670 Köln",
+      "hausnummern": "46"
+    },
+    {
+      "strasse": "Wevelinghovener Str., 50670 Köln",
+      "hausnummern": "1, 5 ,11, 14a, 62"
+    },
+    {
+      "strasse": "Wickrather Str., 50670 Köln",
+      "hausnummern": "1, 6"
+    },
+    {
+      "strasse": "Ritterstr., 50670 Köln",
+      "hausnummern": "9, 11, 13, 15, 17"
+    }
+  ]
+}
