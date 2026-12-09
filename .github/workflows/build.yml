@@ -38,3 +38,27 @@ jobs:
           body: APK zum Installieren auf dem Android-Handy.
           files: Zaehlerjagd.apk
           make_latest: true
+
+  webapp:
+    name: Web-App auf GitHub Pages
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    concurrency:
+      group: pages
+      cancel-in-progress: true
+    steps:
+      - uses: actions/checkout@v4
+      - name: Quellcode entpacken
+        run: unzip -o -q zaehlerroute-src.zip -d build-src
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: build-src/webapp
+      - id: deploy
+        uses: actions/deploy-pages@v4
